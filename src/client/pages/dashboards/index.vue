@@ -56,7 +56,7 @@ const columns = defineColumns<DashboardSchema>([
 async function createDashboard(payload: Record<string, any>) {
     const [error] = await fetcher.try('/api/charts/dashboards', {
         method: 'POST',
-        body: payload,
+        data: payload,
     })
 
     if (error) {
@@ -69,7 +69,7 @@ async function createDashboard(payload: Record<string, any>) {
 async function updateDashboard(id: number, payload: Record<string, any>) {
     const [error] = await fetcher.try(`/api/charts/dashboards/${id}`, {
         method: 'PATCH',
-        body: payload,
+        data: payload,
     })
 
     if (error) {
@@ -135,6 +135,13 @@ async function destroy(id: number) {
     >
         <template #row-actions="{ row }">
             <div class="flex items-center justify-end gap-2">
+                <ZBtn
+                    variant="ghost"
+                    size="sm"
+                    :to="`/charts/dashboards/${row.id}`"
+                >
+                    <ZIcon name="eye" />
+                </ZBtn>
                 <ZDialogForm
                     :schema="schema"
                     :fields="fields"
