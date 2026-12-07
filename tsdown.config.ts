@@ -7,10 +7,12 @@ export default defineConfig({
         'src/server/migrations/**/*.ts',
         'src/server/seeders/**/*.ts',
         'src/server/commands/**/*.ts',
+        'src/server/events/**/*.ts',
     ],
     outDir: 'dist/server',
     tsconfig: 'tsconfig.server.json',
     minify: true,
     unbundle: true,
+    dts: false
 })
 

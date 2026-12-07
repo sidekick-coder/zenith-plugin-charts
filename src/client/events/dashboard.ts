@@ -7,5 +7,6 @@ export default defineListener('plugins:loaded', () => {
     const registry = new DashboardWidgetRegistry()
 
     registry.register(new WidgetChartDefinition(), new WidgetTextDefinition())
+
     container.set(DashboardWidgetRegistry, registry)
 })
