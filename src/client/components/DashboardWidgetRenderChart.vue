@@ -1,10 +1,10 @@
 <script setup lang="ts">
 import { onMounted, ref, watch } from 'vue'
 import { watchDebounced } from '@vueuse/core'
-import { useDashboardWidget } from '@sidekick-coder/zenith-kit/client'
 import { tryCatch } from '@sidekick-coder/zenith-kit/shared'
 import { Icon } from '@sidekick-coder/zenith-kit/components'
 import EChart from './EChart.vue'
+import { useDashboardWidget } from '#client/composables/useDashboardWidget.ts'
 import type WidgetChartDefinition from '#client/entities/WidgetChartDefinition.ts'
 
 const widget = useDashboardWidget()
