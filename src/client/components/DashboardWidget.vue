@@ -97,11 +97,12 @@ function createOptions(from: number, to: number) {
             class="bg-card text-card-foreground relative flex flex-col rounded-xl border shadow-sm h-full overflow-hidden"
         >
             <div class="flex items-center gap-2 border-b px-4 py-3 select-none bg-card text-card-foreground">
-                <Icon
+                <span
                     data-grab-handler
-                    name="GripVertical"
-                    class="size-4 cursor-grab touch-none text-muted-foreground"
-                />
+                    class="flex size-4 cursor-grab touch-none items-center text-muted-foreground"
+                >
+                    <Icon name="GripVertical" />
+                </span>
 
                 <input
                     v-if="editing"

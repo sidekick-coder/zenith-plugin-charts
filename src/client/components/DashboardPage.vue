@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { onMounted, ref  } from 'vue'
+import { onMounted, ref } from 'vue'
 import type { PropType } from 'vue'
 import { fetcher, toast } from '@sidekick-coder/zenith-kit/client'
 import { PageSubtitle, PageTitle, ZButton as Button, ZIcon as Icon } from '@sidekick-coder/zenith-kit/components'
@@ -57,6 +57,7 @@ async function load() {
     await new Promise(resolve => setTimeout(resolve, 500))
 
     loading.value = false
+
 }
 
 async function save() {
